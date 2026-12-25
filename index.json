@@ -1,0 +1,16 @@
+{
+  "id": "my.archive.lossless",
+  "name": "Archive Lossless",
+  "version": "1.0.0",
+  "allowDownloads": 1,
+  "category:music": [
+    {
+      "id": "my-archive-flac",
+      "name": "Internet Archive FLAC",
+      "version": "1.0.0",
+      "code": 1,
+      "type": "MODULE",
+      "download": "https://raw.githubusercontent.com/JUSTHMM/bitchord/main/archive-flac-hires.js"
+    }
+  ]
+}
